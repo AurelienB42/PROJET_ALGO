@@ -1,19 +1,19 @@
 # PROJET_ALGO
-Membres : Berhault Aurélien / Braun Carla / Courrias Clément
+**Membres** : Berhault Aurélien / Braun Carla / Courrias Clément
 
-Responsable de projet : Berhault Aurélien
+**Responsable de projet** : Berhault Aurélien
 
-Modules:
+## Modules:
 
--Caisse : Courrias Clément
+-**Caisse** : Courrias Clément
 
--Boissons : Braun Carla
+-**Boissons** : Braun Carla
 
--Interface : Berhault Aurélien
+-**Interface** : Berhault Aurélien
 
--Statistiques : Berhault Aurélien
+-**Statistiques** : Berhault Aurélien
 
-Planning :
+## Planning :
 
 21/12 : Réunion de lancement pour se mettre d'accord sur les objectifs et devoir de chacun.
 
@@ -26,3 +26,7 @@ Planning :
 02/01 : Mise en commun des améliorations, compilation et tests. Écriture du rapport et diaporama.
 
 03/01 : Étiquetage de la version finale.
+
+## Utilisation de l'IA
+
+Utilisation de l'IA claude par Aurélien pour fusionner une branche de clément dans main.
