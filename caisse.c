@@ -54,11 +54,11 @@ void caisse_init(Caisse caisse[])
     printf("Entrer le nombre de piece de 5 centimes : ");
     scanf("%d", &piece.stock);
     piece.valeur = 5;
-    caisse[5] = piece; //Initialise � l'indice 5 les pi�ces de 0.05 euro
+    caisse[5] = piece; //Initialise à l'indice 5 les pieces de 0.05 euro
 }
 
-//Proc�dure d'affichage du fond de caisse sous forme (valeur pi�ce : stock)
-//Si le code rentr� est le code propri�taire, alors affiche le fond de caisse
+//Procedure d'affichage du fond de caisse sous forme (valeur pi�ce : stock)
+//Si le code rentre est le code propri�taire, alors affiche le fond de caisse
 void caisse_etat(int code, int code_proprietaire, Caisse caisse[])
 {
     saut_ligne();
@@ -116,6 +116,7 @@ int encaissement(int prix)
         }
         printf("somme donnee : %d \n", somme); //Affiche la somme total donn�e � chaque nouvelle pi�ce
     }
+    return somme;
 }
 
 //Proc�dure de calcul de la somme � rendre
