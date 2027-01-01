@@ -16,7 +16,7 @@ typedef struct{
 void caisse_init(Caisse caisse[]);                                  //Proc�dure d'initialisation du fond de caisse
 void caisse_etat(int code, int code_proprietaire, Caisse caisse[]); //Proc�dure d'affichage du fond de caisse sous forme (valeur pi�ce : stock)
 int encaissement(int prix);                                         //Fonction de calcul de la somme donn�e
-void rendu(int paiement, Caisse caisse[]);                          //Proc�dure de calcul de la somme � rendre
+int rendu(int somme_a_rendre, int paiement, Caisse caisse[]);       //Fonction de calcul de la somme � rendre
 void service(Boisson catalogue[], Caisse caisse[], int choix);      //Proc�dure de service de la boisson
 
 #endif // CAISSE_H_INCLUDED
