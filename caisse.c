@@ -121,7 +121,7 @@ int encaissement(int prix)
 
 //Proc�dure de calcul de la somme � rendre
 //Prend en param�tre la somme � rendre et le fond de caisse
-void rendu(int somme_a_rendre, Caisse caisse[])
+int rendu(int somme_a_rendre, int paiement, Caisse caisse[])
 {
     saut_ligne();
 
@@ -150,6 +150,7 @@ void rendu(int somme_a_rendre, Caisse caisse[])
     if(somme_a_rendre == 0)
     {
         printf("Paiement effectue, voici votre rendu de monnaie : %d centimes\n", somme_rendu);
+        return 1;
     }
     else
     {
@@ -157,7 +158,8 @@ void rendu(int somme_a_rendre, Caisse caisse[])
         {
             caisse[i].stock = caisse[i].stock + rendu[i].stock; //Remet les pi�ces rendues dans le fond de caisse d'origine gr�ce au fond de caisse cr�e (rendu)
         }
-        printf("Paiement reffuse, rendu de monnaie impossible voici le remboursement : %d centimes\n", somme_rendu+somme_a_rendre);
+        printf("Paiement reffuse, rendu de monnaie impossible voici le remboursement : %d centimes\n", paiement);
+        return 0;
     }
 }
 
@@ -175,7 +177,10 @@ void service(Boisson catalogue[], Caisse caisse[], int choix)
     {
         paiement = encaissement(catalogue[choix].prix);  //Encaissement
         somme_a_rendre = paiement-catalogue[choix].prix; //Calcul de la somme � rendre
-        rendu(somme_a_rendre, caisse);                   //Calcul du rendu de monnaie
+        if(rendu(somme_a_rendre, paiement, caisse)==1) //Calcul du rendu de monnaie
+        {
+            catalogue[choix].stock = catalogue[choix].stock-1;
+        }
     }
     else
     {
